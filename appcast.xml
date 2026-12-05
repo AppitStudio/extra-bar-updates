@@ -3,6 +3,27 @@
     <channel>
         <title>ExtraBar</title>
         <item>
+            <title>1.8.0</title>
+            <pubDate>Sat, 05 Dec 2026 21:43:35 +0200</pubDate>
+            <sparkle:version>186</sparkle:version>
+            <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.4</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/extra-bar-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>ExtraBar 1.8.0 adds six languages</h2>
+        <ul>
+        <li><strong>Six new languages.</strong> Use ExtraBar in German, Spanish, Hungarian, Japanese, Dutch or Simplified Chinese. Choose ExtraBar’s language in System Settings → General → Language &amp; Region → Applications, then reopen the app.</li>
+        <li><strong>Community translations.</strong> <a href="https://github.com/AppitStudio/extrabar-translations">Suggest wording or use the offline translation editor</a>.</li>
+        <li><strong>Raycast commands.</strong> Ask a connected AI assistant to list your installed Raycast commands and add the ones you choose to your bar.</li>
+        <li><strong>Menu bar icons.</strong> Plain item icons in Menu Bar Mode and ExtraBar’s monochrome menu bar icons now follow the menu bar’s appearance.</li>
+        <li><strong>Update access.</strong> If your license doesn’t cover the version you opened, ExtraBar explains your options and links to support.</li>
+        </ul>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/extra-bar-updates/releases/download/v1.8.0/ExtraBar.dmg" length="28116735" type="application/octet-stream" sparkle:edSignature="Oh6mBoKp8f+V9Jn3qOPYxvoeqjl9/nL2/uZEaAjj7jZQfnuuOUtGAgzfDD4dbmFqbKxnQO8hOQYOrwRUgbj6BA=="/>
+        </item>
+        <item>
             <title>1.7.9</title>
             <pubDate>Thu, 26 Nov 2026 16:53:21 +0200</pubDate>
             <sparkle:version>184</sparkle:version>
